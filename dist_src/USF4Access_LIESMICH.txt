@@ -1,0 +1,135 @@
+USF4Access 0.1.3 – Zugänglichkeits-Mod für Ultra Street Fighter IV
+====================================================================
+
+Neu in Version 0.1.3
+- Online-Schutz: In Online-Kämpfen und im Mehrspielerkampf-Modus ist das Mod-Menü gesperrt, weil es das Spiel anhält (siehe „Online spielen“).
+- Seitenwechsel: Die Glocken bimmeln nicht mehr mehrfach, wenn die Kämpfer übereinander stehen.
+
+Version 0.1.2
+- Menüs mit Einstellungen werden jetzt beim Blättern gelesen: Name, eingestellter Wert, Position und Hilfetext. Das gilt für die Arcade-, Versus- und Trainings-Einstellungen nach der Moduswahl, die Optionen mit allen Unterseiten (Ton, Bildschirm, Grafik, Steuerung), Pausenmenüs, Rückfragen und die Spielerdaten.
+- Ändert sich nur der Wert (links/rechts), wird nur der neue Wert angesagt.
+- Charakter anpassen (nach der Figurenwahl): Zeile und Wert werden angesagt, zum Beispiel „Kleidung: Alternat. 1“, „Farbe: 3“, „Edition: USFIV“.
+- Ultra-Auswahl: Die Ultra unter dem Cursor wird mit Position angesagt.
+- Listen wie die Tastenbelegung werden nicht mehr auf einmal vorgelesen.
+
+Version 0.1.1
+- Texte, die das Spiel als Kennung schickt (zum Beispiel ID_DLG_0015), werden jetzt als richtiger Text vorgelesen.
+- Hauptmenü: Beim Blättern mit hoch und runter wird der gewählte Punkt mit Position und Beschreibung angesagt, beim Öffnen auch der Seitentitel.
+- Figurenauswahl: Der Name der Figur unter dem Cursor wird schon beim Bewegen angesagt, nicht erst beim Bestätigen.
+- Ultra-Auswahl: Die Namen der Ultras werden beim Öffnen vorgelesen.
+- F4 liest die Tastenleiste des Spiels, Umschalt+F4 die Tasten des Mods.
+- Nur noch sichere Spieltexte werden gesprochen (keine internen Namen wie swan_tm mehr).
+
+Version 0.1.0 (erste Testversion)
+- Mod-Menü mit allen Schaltern, beim ersten Start vor dem Spiel.
+- Sprache des Mods und der Stimme folgt automatisch der Sprache des Spiels (Deutsch oder Englisch).
+- Texte des Spiels werden vorgelesen: Menüs, Beschreibungen, Rückfragen und Meldungen. Zur Beschreibung eines Menüpunkts sagt der Mod auch seinen Namen. Erste Fassung, sie wird mit deinen Tests verbessert.
+- Figurenauswahl: Der Name der Figur unter dem Cursor wird angesagt (sofern das Spiel ihn wie erwartet meldet).
+- Im Kampf:
+  - Ton, sobald die Runde beginnt und du kämpfen kannst.
+  - Peilton zum Gegner: Seite = Richtung, schneller = näher, tiefer = Gegner hat weniger Energie, deutlich höher = Gegner springt.
+  - Seitenwechsel: drei helle Glockentöne aus der neuen Richtung (auf Wunsch mit Ansage).
+  - Warnung bei wenig eigener Energie, Ansage „Gegner geschwächt“, „Super bereit“ und „Ultra bereit“.
+  - Runde gewonnen oder verloren, Unentschieden, Kampf gewonnen oder verloren.
+  - F5 oder L3: Energie beider Kämpfer, Super- und Ultra-Leiste, Richtung, Abstand und Zeit.
+- Deine Seite (Spieler 1 oder 2) erkennt der Mod daran, welche Figur sich mit deinem Stick bewegt. Im Mod-Menü auch fest einstellbar.
+
+
+Installation
+------------
+1. Den Spielordner öffnen: In Steam Rechtsklick auf Ultra Street Fighter IV, Verwalten, Lokale Dateien durchsuchen. Dort liegt SSFIV.exe.
+2. Den Inhalt dieser ZIP-Datei in diesen Ordner entpacken. Danach liegen dort:
+   - dinput8.dll (neben SSFIV.exe)
+   - der Ordner USF4Access mit USF4AccessSpeech.exe
+   - diese Anleitung und USF4Access_Daten_sammeln.bat
+3. Das Spiel normal über Steam starten.
+
+Beim ersten Start erscheint vor dem Spiel ein kleines Einrichtungsfenster mit dem gesprochenen Mod-Menü. Erst „Speichern“ (oder F11 oder Start) startet das Spiel.
+
+Deinstallation: dinput8.dll und den Ordner USF4Access aus dem Spielordner löschen.
+
+
+Tasten im Spiel
+---------------
+Strg (allein)     Sprache stoppen
+F10               Sprache stoppen
+F9                Letzte Ansage wiederholen
+F2                Zuletzt erschienene Texte vorlesen
+F3                Letzte Auswahl wiederholen
+F4                Tastenleiste des Spiels (Umschalt+F4: Tasten des Mods)
+F5                Kampfstatus: Energie, Leisten, Richtung, Abstand, Zeit
+F7 / Umschalt+F7  Sprechtempo schneller / langsamer
+F11               Mod-Menü öffnen (das Spiel steht still, solange es offen ist; online gesperrt)
+F12               Markierung ins Protokoll schreiben (wenn etwas auffällt)
+Strg+F12          Markierung mit allen Werten (für die Entwicklung)
+
+Controller (im Mod-Menü änderbar)
+Ansicht und R3 zusammen   Mod-Menü öffnen
+L3 (linken Stick drücken)  Kampfstatus
+R3 (rechten Stick drücken) Letzte Ansage wiederholen
+PlayStation-Namen: Ansicht = Share/Create, L3/R3 = Sticks drücken.
+
+
+Mod-Menü
+--------
+Tastatur: Pfeil hoch/runter wählt, Pfeil links/rechts ändert, Eingabe oder Leertaste schaltet um oder öffnet, F1 erklärt den Eintrag, Rücktaste geht zurück, F11 speichert und schließt.
+Controller: Steuerkreuz oder linker Stick wählt und ändert, A schaltet um, Y erklärt, B geht zurück, Start speichert und schließt.
+
+Untermenüs: Sprache und Stimme (Sprachausgabe SAPI, OneCore oder Screenreader), Vorlesen, Kampf, Töne und Lautstärke (mit „Alle Töne vorspielen“), Controller, Erweitert. Danach Donation, Accessibility Mods by Grybyx, Speichern und Verwerfen.
+
+
+Die Töne im Kampf
+-----------------
+Alle Töne lassen sich im Mod-Menü unter Töne und Lautstärke mit „Alle Töne vorspielen“ anhören.
+- Zwei steigende Töne: Die Runde beginnt, du kannst kämpfen.
+- Kurzer Ton aus der Richtung des Gegners: Peilton. Schneller = näher, tiefer = weniger Energie, deutlich höher = er springt.
+- Drei helle Glockentöne: Der Gegner hat die Seite gewechselt, sie kommen aus seiner neuen Richtung.
+- Zwei tiefe harte Töne: deine Energie ist knapp.
+- Fallender Ton von der Seite des Gegners: Gegner geschwächt.
+- Zwei helle Töne: Super- oder Ultra-Leiste bereit.
+- Drei steigende Töne: Runde gewonnen. Drei fallende Töne: Runde verloren.
+
+
+Sprachausgabe
+-------------
+Im Mod-Menü unter Sprache und Stimme lässt sich die Sprachausgabe wählen:
+- SAPI-Stimmen (Standard, USF4AccessSpeech.exe),
+- OneCore-Stimmen von Windows,
+- Screenreader: Der Mod spricht über NVDA, JAWS oder einen anderen laufenden Screenreader (auch Braille). Stimme und Tempo bestimmt dann der Screenreader.
+OneCore und Screenreader laufen über die Bibliothek Prism (USF4Access\prism.dll, USF4AccessSpeech64.exe).
+
+
+Hinweise zum Spiel
+------------------
+- Diese erste Version ist eine Testversion. Der Kampf nutzt bekannte Werte des Spiels und sollte schon funktionieren. Die Menüs liest der Mod über die Texte, die das Spiel an seine Menügrafik schickt; das wird mit deinen Protokollen verfeinert.
+- Keine Einstellung des Spiels muss für den Mod geändert werden.
+
+
+Online spielen
+--------------
+- Ultra Street Fighter IV hat kein Anti-Cheat-System (kein VAC). Der Mod ändert keine Spieldateien, keine Kampfwerte und keine Eingaben, die an andere Spieler gehen; er liest nur Werte und spielt Töne. Er gibt keinen Vorteil über die Informationen hinaus, die Sehende auf dem Bildschirm sehen.
+- Das Mod-Menü hält das Spiel an, solange es offen ist. Online würde das zu Verzögerung oder Verbindungsabbruch führen. Darum ist das Mod-Menü (F11, Ansicht+R3) in Online-Kämpfen gesperrt und solange im Hauptmenü „Mehrspielerkampf“ ausgewählt ist. Mod-Einstellungen also vor dem Online-Spiel anpassen.
+- Kampfanfragen von Steam-Spielern im Arcade-Modus werden ab Kampfbeginn als Online-Kampf erkannt.
+- Alle anderen Tasten (F2 bis F12, L3, R3) funktionieren auch online.
+- Online-Spiel bleibt auf eigenes Risiko: CAPCOM unterstützt keine Mods.
+
+
+Wenn etwas nicht funktioniert
+-----------------------------
+USF4Access_Daten_sammeln.bat im Spielordner doppelklicken. Sie legt eine ZIP-Datei mit Datum und Uhrzeit auf den Desktop (Protokolle, Einstellungen, Absturzberichte). Diese ZIP bitte schicken, am besten mit einem Satz, was wann passiert ist.
+
+Die Dateien des Mods liegen im Ordner USF4Access (Einstellungen USF4Access.ini, Protokoll USF4Access.log, Unterordner Protokolle). Ist der Spielordner schreibgeschützt, liegen sie unter %LOCALAPPDATA%\USF4Access.
+
+
+Links
+-----
+Donation: https://buymeacoffee.com/blindretrogamer/
+Accessibility Mods by Grybyx: https://github.com/grybyx/
+Ultra Street Fighter IV auf Steam: https://store.steampowered.com/app/45760/
+
+
+Lizenz
+------
+USF4Access steht unter der GNU General Public License v3.0 (USF4Access\LICENSE.txt). Copyright (c) 2026 Christian Ohrens (Grybyx).
+Adressen und Datenaufbau des Kampfsystems stammen aus dem Projekt sf4e (MIT-Lizenz). Der Sprachserver ist in Go geschrieben. Prism (prism.dll) steht unter der MPL-2.0 (https://github.com/ethindp/prism). Lizenzen in USF4Access\THIRD_PARTY_NOTICES.txt und USF4Access\licenses\.
+Ultra Street Fighter IV gehört CAPCOM. Der Mod verändert keine Spieldateien.
